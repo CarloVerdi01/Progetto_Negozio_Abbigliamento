@@ -40,7 +40,7 @@ public class Magazziniere implements ClerkObserver{
         magazzino.removeProduct(prodotto);
     }
 
-    //meotodo per l'observer con il commesso, percmette di effettuare il controllo della presenza del prodotto richiesto dal commesso, se è presente effettua la nortifica al commesso tramite l'altro observer
+    //meotodo per l'observer con il commesso, permette di effettuare il controllo della presenza del prodotto richiesto dal commesso, se è presente effettua la notifica al commesso tramite l'altro observer
     @Override
     public void UpdateMagazzino(Negozio n, Magazzino m, Carrello c, Prodotto p){
         boolean found = false;

@@ -3,7 +3,7 @@ import java.util.ArrayList;
 import java.util.List;
 public class Campionario {
 
-    private static Campionario instance;                                                                     //è utilizzata per mantenere l'unica istanza condivisa del Campionario, in modo da impedire che venga creata una nuova instanza di campionario da parte di un'altra classe
+    private static Campionario instance; //è utilizzata per mantenere l'unica istanza condivisa del Campionario, in modo da impedire che venga creata una nuova instanza di campionario da parte di un'altra classe
     private ArrayList<Prodotto> campionario;
 
 

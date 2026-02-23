@@ -2,7 +2,7 @@ import java.lang.reflect.Array;
 import java.util.ArrayList;
 
 public class Direttore implements ClientObserver{
-    public Direttore(String n, String s){   //FIXME inserire altri attributi al direttore
+    public Direttore(String n, String s){
         directorName = n;
         directorSurname = s;
         clienti_registrati = new ArrayList<>();
@@ -47,7 +47,7 @@ public class Direttore implements ClientObserver{
 
     public void registerClient(Cliente c){
         boolean found = false;
-        for (Cliente cliente : clienti_registrati){
+        for (Cliente cliente : clienti_registrati){ //if (clienti_registrati.contains(c)) alternativa
             if (cliente.getClientName().equals(c.getClientName()) && cliente.getClientSurname().equals(c.getClientSurname())
                     && cliente.getClientNumber().equals(c.getClientNumber())){
                 found = true;

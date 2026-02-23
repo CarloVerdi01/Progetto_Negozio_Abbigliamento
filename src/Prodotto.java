@@ -1,6 +1,6 @@
 import java.util.Objects;
 public abstract class Prodotto {
-    public Prodotto(String type, String name, String size, String brand, String color, float price, String description){//FIXME rivedere quali attributi utilizzare come base per tutti i prodotti
+    public Prodotto(String type, String name, String size, String brand, String color, float price, String description){
         productType = type;
         productName = name;
         productSize = size;

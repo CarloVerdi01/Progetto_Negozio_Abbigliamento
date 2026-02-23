@@ -61,7 +61,7 @@ public class DirettoreTest {
     }
 
     @Test
-    public void testRegistrazioneClientegiàPresente(){ //FIXME
+    public void testRegistrazioneClientegiàPresente(){
         direttore.registerClient(cliente);
         direttore.registerClient(cliente2);
         assertTrue(direttore.getClientiRegistrati().contains(cliente));
